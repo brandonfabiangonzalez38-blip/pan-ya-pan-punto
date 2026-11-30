@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Pan & punto - Pedidos</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+  <header>
+    <h1>Pan & punto</h1>
+    <nav>
+      <a href="index.html">Inicio</a> |
+      <a href="pedidos.html">Pedidos e Inventario</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="caja">
+      <h2>Hacer Pedido</h2>
+      <form id="form-pedido">
+        <label>Nombre del cliente:</label><br>
+        <input type="text" id="cliente" required><br><br>
+
+        <div id="resumen-pedido">No has agregado productos.</div>
+        <p><strong id="total">Total: $0</strong></p>
+
+        <button type="submit">Confirmar pedido</button>
+      </form>
+      <p id="mensaje-pedido"></p>
+    </div>
+
+    <div class="caja">
+      <h2>Inventario de Panadería</h2>
+      <form id="form-inventario">
+        <input type="text" id="nombre-pan" placeholder="Nombre del pan" required>
+        <input type="number" id="precio-pan" placeholder="Precio" required>
+        <input type="number" id="cantidad-pan" placeholder="Cantidad" required>
+        <button type="submit">Agregar al inventario</button>
+      </form>
+
+      <br>
+      <table>
+        <thead>
+          <tr>
+            <th>Producto</th>
+            <th>Precio</th>
+            <th>Cantidad</th>
+          </tr>
+        </thead>
+        <tbody id="tabla-inventario"></tbody>
+      </table>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
